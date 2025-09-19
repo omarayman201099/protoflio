@@ -1,0 +1,145 @@
+.container{
+  height: 100vh;
+}
+
+
+.about{
+ border: gray .1px solid;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.5s;
+  cursor: pointer;
+  background-color: 0 0 20px rgba(119, 66, 168, 0.6);
+
+
+
+}
+
+
+
+.about:hover{
+  background-color: #D1D5DB;
+  color: black;
+  transition: 0.5s;
+}
+
+
+.typing {
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: 24px;
+  font-weight: 700;
+
+  animation: typing 3s steps(30, end) 0s infinite alternate,
+             blink .5s step-end infinite;
+}
+
+/* حركة الكتابة */
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+
+
+
+.devo{
+ font-size: 72px;
+
+ font-weight: 800;
+  text-shadow: -2px -2px 25px rgba(119, 66, 168, 0.6),
+
+
+}
+
+.developer-text {
+  font-weight: 800;
+  font-size: 73px; /* كبرها زي ما تحب */
+  background: linear-gradient(to right, #a855f7, #ec4899, #3b82f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+
+
+.social{
+  padding: 12px 24px;
+  border-radius: 12px;
+  background-color: #030514; /* لون أصفر */
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.3s ease;
+  box-shadow:0 0 20px rgba(119, 66, 168, 0.6);
+}
+
+
+.soial-media {
+  font-size: 1.8rem;           /* حجم الأيقونة */
+     /* مسافة بين الأيقونات */
+  color: gray;              /* اللون الأساسي */
+  transition: all 0.3s ease;
+  margin-top: 20px;
+  padding: 10px;   /* انيميشن ناعم */
+}
+
+.soial-media:hover {
+  transform: scale(1.2) rotate(8deg);
+  color: #1a2470;
+}
+.title {
+  font-size: 3rem; /* الحجم */
+  font-weight: 800;
+  color: #fff; /* لون النص الأساسي */
+
+
+}
+
+
+
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 1s ease forwards;
+}
+
+/* لتأخير الأنيميشن */
+.animate-delay-200 {
+  animation-delay: 0.2s;
+}
+.animate-delay-300 {
+  animation-delay: 0.3s;
+}
+.animate-delay-400 {
+  animation-delay: 0.4s;
+}
+.animate-delay-500 {
+  animation-delay: 0.5s;
+}
+.animate-delay-600 {
+  animation-delay: 0.6s;
+}
+.animate-delay-700 {
+  animation-delay: 0.7s;
+}
+.animate-delay-800 {
+  animation-delay: 0.8s;
+}
+.animate-delay-900 {
+  animation-delay: 0.9s;
+}

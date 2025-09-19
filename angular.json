@@ -19,13 +19,15 @@
             ],
             "tsConfig": "tsconfig.app.json",
             "assets": [
-              {
+                "src/assets",
+                {
                 "glob": "**/*",
                 "input": "public"
               }
             ],
             "styles": [
-              "src/styles.css"
+  "node_modules/@fortawesome/fontawesome-free/css/all.min.css",
+  "src/styles.css"
             ]
           },
           "configurations": {
@@ -82,11 +84,16 @@
               }
             ],
             "styles": [
-              "src/styles.css"
+              "src/styles.css",
+              "node_modules/@fortawesome/fontawesome-free/css/all.min.css"
+
             ]
           }
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "abb751a7-f8a9-4b2a-ac25-d76fd93970d2"
   }
 }
